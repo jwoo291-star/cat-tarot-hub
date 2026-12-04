@@ -45,13 +45,14 @@
     var reversed = ((seed >>> 8) % 2) === 1;
     var label = reversed ? "Reversed" : "Upright";
     host.innerHTML =
-      '<p class="eyebrow">Card of the day</p>' +
-      '<p style="margin-bottom:6px"><strong style="font-family:var(--serif);font-size:1.28rem">' +
+      '<div style="display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;width:100%">' +
+      '<p class="eyebrow" style="margin:0">Card of the day</p>' +
+      '<p style="margin:0"><strong style="font-family:var(--serif);font-size:1.28rem">' +
       escapeHtml(card.name) + "</strong> " +
       '<span class="badge ' + (reversed ? "badge-rev" : "badge-up") + '">' + label + "</span></p>" +
-      '<p class="small" style="color:var(--muted);margin-bottom:0">' +
+      '<p class="small" style="color:var(--muted);margin:0">' +
       escapeHtml(reversed ? card.kw_rev : card.kw_up) +
-      ' &middot; <a href="#card-' + slug(card.name) + '">read the full card</a></p>';
+      ' &middot; <a href="#card-' + slug(card.name) + '">read the full card</a></p></div>';
   }
 
   /* ------------------------------------------------------------- helpers */
