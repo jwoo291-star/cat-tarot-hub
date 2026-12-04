@@ -125,7 +125,7 @@
           <p class="muted small">Your age in calendar years, months and days — not an average-month estimate — plus the weekday you were born and how long until your next birthday.</p>
           <form id="age-form" novalidate style="margin-top:16px">
             <label class="field-label" for="a-birth">Birth date</label>
-            <input type="date" id="a-birth" required>
+            <input type="date" id="a-birth" min="1900-01-01" max="2100-12-31" required>
             <div style="margin-top:16px">
               <button class="btn btn-primary btn-block" type="submit">Calculate my age</button>
             </div>
@@ -141,11 +141,11 @@
             <div class="field-row two">
               <div>
                 <label class="field-label" for="d-start">Start date</label>
-                <input type="date" id="d-start">
+                <input type="date" id="d-start" min="1900-01-01" max="2100-12-31">
               </div>
               <div>
                 <label class="field-label" for="d-end">End date</label>
-                <input type="date" id="d-end">
+                <input type="date" id="d-end" min="1900-01-01" max="2100-12-31">
               </div>
             </div>
           <p class="small muted" style="margin-top:12px">Fill both dates and the answer appears immediately.</p>

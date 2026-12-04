@@ -114,7 +114,7 @@
           paragraphs([card.love, reversed ? card.rev : card.up]) +
           metaBlock([
             ["In love", escapeHtml(card.love)],
-            ["In work &amp; money", escapeHtml(card.work)]
+            ["In work & money", escapeHtml(card.work)]
           ])
       };
     }
@@ -128,7 +128,7 @@
             reversed ? card.y2027 : card.y2027_rev
           ]) +
           metaBlock([
-            ["In work &amp; money", escapeHtml(card.work)],
+            ["In work & money", escapeHtml(card.work)],
             ["Journal question", escapeHtml(card.prompt)]
           ])
       };
@@ -141,7 +141,7 @@
         paragraphs([reversed ? card.rev : card.up]) +
         metaBlock([
           ["In love", escapeHtml(card.love)],
-          ["In work &amp; money", escapeHtml(card.work)],
+          ["In work & money", escapeHtml(card.work)],
           ["2027 outlook", escapeHtml(reversed ? card.y2027_rev : card.y2027)],
           ["Journal question", escapeHtml(card.prompt)]
         ])
